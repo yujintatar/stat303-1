@@ -1,0 +1,12 @@
+Variable,Type,Missing,Mean,Median,Min,Max,Unique values,Top levels (count)
+Trip duration (min),Continuous,0,14.2,9.43,1.0,1439.96,—,—
+Distance to Wrigley (mi),Continuous,0,7.52,6.13,0.1,21.48,—,—
+Distance to Soldier Field (mi),Continuous,0,7.03,6.98,0.22,15.21,—,—
+Distance to United Center (mi),Continuous,0,6.14,5.73,0.05,17.35,—,—
+Daily departures per station,Continuous,0,19.0,10.0,0.0,290.0,—,—
+Baseline departures (normal-day mean),Continuous,0,21.5,10.12,0.13,125.5,—,—
+Game-day % lift,Continuous,0,462.18,50.0,-100.0,25700.0,—,—
+Start station ID,Categorical,1216134,—,—,—,—,1972.0,"CHI01747 (65,927); CHI00374 (36,035); CHI00252 (34,256)"
+Month,Categorical,0,—,—,—,—,12.0,"7 (1,302); 8 (1,302); 10 (1,301); 5 (1,284); 6 (1,260)"
+Weekend,Categorical,0,—,—,—,—,2.0,"False (10,607); True (4,278)"
+Game day (near a venue),Categorical,0,—,—,—,—,2.0,"False (12,342); True (2,543)"
