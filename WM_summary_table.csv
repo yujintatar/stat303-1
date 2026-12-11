@@ -1,0 +1,10 @@
+Variable,Type,Missing,Mean,Median,Min,Max,Unique values,Top levels (count)
+Trip duration (min),Continuous,0,13.54,9.1,1.0,1439.94,—,—
+Start latitude,Continuous,0,41.9,41.9,41.65,42.07,—,—
+Start longitude,Continuous,0,-87.65,-87.64,-87.86,-87.53,—,—
+Bike type,Categorical,0,—,—,—,—,2,"electric_bike (566,487); classic_bike (184,321)"
+Start station ID,Categorical,148642,—,—,—,—,1559,"CHI01747 (6,616); CHI00551 (4,444); CHI00765 (3,917)"
+Docks in service per station,Continuous,0,16.57,15.0,1,120,—,—
+Station status,Categorical,0,—,—,—,—,1,"In Service (1,217)"
+Community population (2010),Continuous,0,35007.77,31028.0,2876,98514,—,—
+Chicago community area,Categorical,0,—,—,—,—,77,DOUGLAS (1); OAKLAND (1); FULLER PARK (1)
