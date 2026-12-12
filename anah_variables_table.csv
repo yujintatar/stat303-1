@@ -1,0 +1,5 @@
+Variable,Type,Missing,Unique,Mean,Median,Min,Max,Distribution
+community,Categorical,0,70.0,,,,,"{'ALBANY PARK': 1, 'ARMOUR SQUARE': 1, 'ASHBURN': 1, 'AUBURN GRESHAM': 1, 'AUSTIN': 1}"
+dominant_lane,Categorical,0,4.0,,,,,"{'Buffered Bike Lane': 33, 'Neighborhood Greenway': 18, 'Marked Shared Lane': 11, 'Protected Bike Lane': 8}"
+HARDSHIP INDEX_x,Continuous,1,,49.46376811594203,51.0,1.0,98.0,
+bike_crashes,Continuous,0,,269.54285714285714,135.0,3.0,1571.0,
